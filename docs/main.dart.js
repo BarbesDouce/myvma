@@ -45376,7 +45376,7 @@ s=A.b([s,B.SI,A.b7(B.d.a9(r,0)+" % VMA",o,o,o,o,B.Xw,o,o,o),B.SG],t.p)
 if(p.gDK()!=null){q=p.gDK()
 q.toString
 s.push(A.b7(p.X6(q*r/100)+" /km",o,o,o,o,B.Wd,o,o,o))}else s.push(B.YT)
-s=A.cD(s,B.N,B.cK,B.T)}return A.tS(!1,m,!0,A.iB(o,A.dN(s,88,o),B.B,o,o,new A.ea(B.l,o,new A.dd(k,k,k,k),l,j,o,B.bj),o,o,o,B.GA,o,o,o),o,!0,o,o,o,o,o,o,o,o,o,new A.ak4(p,a),o,o,o,o,o)},
+s=A.cD(s,B.N,B.cK,B.T)}return A.tS(!1,m,!0,A.iB(o,A.dN(s,200,o),B.B,o,o,new A.ea(B.l,o,new A.dd(k,k,k,k),l,j,o,B.bj),o,o,o,B.GA,o,o,o),o,!0,o,o,o,o,o,o,o,o,o,new A.ak4(p,a),o,o,o,o,o)},
 l(){var s=this.e
 s.m$=$.ab()
 s.M$=0
